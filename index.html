@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=check" />
+    <link rel="stylesheet" href="style.css">
+    <title>To Do List</title>
+</head>
+<body onload="iniciarPagina()">
+    <header>
+        <h1>Minhas tarefas</h1>
+    </header>
+    <main>
+        <section class="container" id="container">
+            <ul id="lista" type="none"></ul>
+        </section>
+        <section class="menu">
+            <p id="mensagem"></p>
+            <input type="text" placeholder="Adicione uma tarefa" size="25" id="entrada" onkeydown="ativarEntrada()">
+            <div class="botoes">
+                <button type="button" id="adicionar" onclick="adicionarTarefa()">Adicionar tarefa</button>
+                <button type="reset" id="limpar" onclick="limparEntrada()">Limpar</button>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
