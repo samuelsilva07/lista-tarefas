@@ -10,6 +10,6 @@ Durante meus estudos em Desenvolvimento Web, desenvolvi essa to-do list simples 
 
 ## 💡 Como utilizar o site?
 
-Acesse o link da página <a href="#">aqui.</a>
+Acesse o link da página <a href="https://github.com/samuelsilva07/lista-tarefas" target="_blank" rel="noopener noreferrer">aqui.</a>
 
 ### Obrigado por visitar esse repositório!!! 😀
