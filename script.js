@@ -1,6 +1,7 @@
 var listaTarefas = [];
 
 function iniciarPagina() {
+    listaTarefas = JSON.parse(localStorage.getItem("tarefas")) || [];
     atualizarLista();
     limparEntrada();
 }
@@ -26,6 +27,8 @@ function atualizarLista() {
         container.style.display = "none";
         mensagem.innerText = "Você está sem tarefas no momento.";
     }
+    
+    localStorage.setItem("tarefas", JSON.stringify(listaTarefas));
 }
 
 function exibirTarefa(tarefa, index) {
